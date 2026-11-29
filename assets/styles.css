@@ -88,3 +88,6 @@
 .service-process p{color:var(--muted);font-size:13px;line-height:1.6}
 @media(max-width:900px){.service-process{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.service-cards,.service-type-grid,.service-process{grid-template-columns:1fr}.service-card{padding:28px;min-height:450px}.service-card>a{left:28px}}
+
+/* Footer service expansion */
+@media(min-width:1001px){.footer-links{grid-template-columns:repeat(4,1fr)}}
