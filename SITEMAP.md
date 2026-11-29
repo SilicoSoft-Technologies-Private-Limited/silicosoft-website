@@ -44,3 +44,16 @@
 - Newsroom / company updates
 - Status page and customer support portal
 - Privacy policy, terms, cookie policy and responsible disclosure
+
+
+## Services
+
+- Website Design, Redesign & Conversion Optimization — `service-website-development.html`
+- Cloud Hosting, Database & Infrastructure Services — `service-cloud-hosting.html`
+
+### Reserved product logo paths
+
+- Vidyara EMS™ approved logo: `assets/brand/products/vidyara-ems-logo.png`
+- SilicoMed™ approved logo: `assets/brand/products/silicomed-logo.png`
+
+Temporary visual placeholders and upload instructions are stored in `assets/brand/products/`.
