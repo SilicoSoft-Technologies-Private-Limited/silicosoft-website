@@ -33,6 +33,10 @@
 - Removed/reframed unverified claims including 99.9% uptime, 24×7 support, ABDM-ready language and an unverified office location.
 - Labelled dashboard figures as illustrative/demo data.
 - Added trademark declaration using ™ only.
+- Added Website Design, Redesign & Conversion Optimization service with a dedicated enquiry page.
+- Added Cloud Hosting, Database & Infrastructure Services with a dedicated enquiry page.
+- Added both services to homepage navigation, service cards, footer, enquiry selector and sitemap.
+- Created Git placeholders and reserved upload paths for future Vidyara EMS™ and SilicoMed™ approved logos.
 - CNAME remains configured as silicosoft.in.
 
 ## Official logo assets currently found in /assets
@@ -92,8 +96,8 @@ No clearly named Vidyara EMS™ or SilicoMed™ logo files were found during the
 - Responsive design preservation
 
 ### Pending management input / production configuration
-- Missing Vidyara EMS™ logo
-- Missing SilicoMed™ logo
+- Vidyara EMS™ final logo pending; reserved path: assets/brand/products/vidyara-ems-logo.png
+- SilicoMed™ final logo pending; reserved path: assets/brand/products/silicomed-logo.png
 - Product screenshots/videos not yet supplied
 - Approved vacancies not yet supplied
 - DPIIT recognition details after approval
