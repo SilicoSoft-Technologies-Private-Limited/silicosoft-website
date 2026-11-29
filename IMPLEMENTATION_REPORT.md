@@ -30,13 +30,15 @@
 - Added canonical URLs and Open Graph metadata.
 - Added sitemap.xml and robots.txt.
 - Replaced all identified hello@silicosoft.in references with it@silicosoft.in.
-- Removed/reframed unverified claims including 99.9% uptime, 24×7 support, ABDM-ready language and an unverified office location.
+- Removed/reframed unverified claims including 99.9% uptime, 24×7 support and an unverified office location; ABDM-ready language has now been restored specifically for SilicoMed™ following management confirmation.
 - Labelled dashboard figures as illustrative/demo data.
 - Added trademark declaration using ™ only.
 - Added Website Design, Redesign & Conversion Optimization service with a dedicated enquiry page.
 - Added Cloud Hosting, Database & Infrastructure Services with a dedicated enquiry page.
 - Added both services to homepage navigation, service cards, footer, enquiry selector and sitemap.
 - Created Git placeholders and reserved upload paths for future Vidyara EMS™ and SilicoMed™ approved logos.
+- SilicoMed™ – HMIS marked as ABDM-ready following management confirmation.
+- SilicoSoft Technologies identified as a DPIIT-recognized Startup India company; certificate number/date pending entry from the certificate.
 - CNAME remains configured as silicosoft.in.
 
 ## Official logo assets currently found in /assets
@@ -55,7 +57,7 @@ No clearly named Vidyara EMS™ or SilicoMed™ logo files were found during the
 3. **Approved product screenshots** — not available at present.
 4. Any additional approved product demonstration videos, if management wants them published.
 5. Current approved job vacancies, if Careers should list openings.
-6. DPIIT recognition number/date/approved branding only after recognition is formally granted.
+6. DPIIT recognition certificate number/date and approved branding details.
 
 ## Management inputs received and implemented
 
@@ -100,5 +102,5 @@ No clearly named Vidyara EMS™ or SilicoMed™ logo files were found during the
 - SilicoMed™ final logo pending; reserved path: assets/brand/products/silicomed-logo.png
 - Product screenshots/videos not yet supplied
 - Approved vacancies not yet supplied
-- DPIIT recognition details after approval
+- DPIIT certificate number/date and approved recognition branding details
 - Production GitHub Pages/custom-domain 404 resolution
