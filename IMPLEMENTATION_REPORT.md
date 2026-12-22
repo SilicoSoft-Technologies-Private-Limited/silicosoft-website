@@ -39,6 +39,7 @@
 - Created Git placeholders and reserved upload paths for future Vidyara EMS™ and SilicoMed™ approved logos.
 - SilicoMed™ – HMIS marked as ABDM-ready following management confirmation.
 - SilicoSoft Technologies identified as a DPIIT-recognized Startup India company; certificate number/date pending entry from the certificate.
+- Updated AyuvyaHR™ mobile privacy disclosures: front-camera and precise-location use only during face enrollment/attendance, encrypted enrolled face photo, Amazon Rekognition in employer AWS account, no retention of attendance photos, no background location tracking, and 1-year retention of enrolled face photos/face data.
 - CNAME remains configured as silicosoft.in.
 
 ## Official logo assets currently found in /assets
